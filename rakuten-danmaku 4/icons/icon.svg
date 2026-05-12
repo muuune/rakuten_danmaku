@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="16" fill="#bf0000"/>
+  <!-- Three danmaku lines flying left -->
+  <rect x="20" y="28" width="88" height="12" rx="6" fill="white" opacity="0.95"/>
+  <rect x="34" y="58" width="74" height="12" rx="6" fill="white" opacity="0.80"/>
+  <rect x="10" y="88" width="60" height="12" rx="6" fill="white" opacity="0.65"/>
+  <!-- Arrow tips -->
+  <polygon points="108,22 120,34 108,46" fill="white" opacity="0.95"/>
+  <polygon points="108,52 120,64 108,76" fill="white" opacity="0.80"/>
+  <polygon points="70,82 82,94 70,106" fill="white" opacity="0.65"/>
+</svg>

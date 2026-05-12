@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "RakutenTVコメント弾幕",
+  "version": "1.0.0",
+  "description": "Rakuten TV のライブ配信コメントを弾幕表示する拡張機能です。",
+  "permissions": ["storage", "scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Rakuten TV 弾幕",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://tv.rakuten.co.jp/*",
+        "https://sports.tv.rakuten.co.jp/*",
+        "https://*.tv.rakuten.co.jp/*"
+      ],
+      "js": ["page-interceptor.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": [
+        "https://tv.rakuten.co.jp/*",
+        "https://sports.tv.rakuten.co.jp/*",
+        "https://*.tv.rakuten.co.jp/*"
+      ],
+      "js": ["content.js"],
+      "css": ["danmaku.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
